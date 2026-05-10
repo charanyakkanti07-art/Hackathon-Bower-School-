@@ -1,0 +1,66 @@
+[
+  {
+    "name": "candidate",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "description": "Candidate's full name",
+        "options": null
+      },
+      {
+        "name": "role",
+        "type": "text",
+        "description": "Target role",
+        "options": null
+      },
+      {
+        "name": "stage",
+        "type": "text",
+        "description": "Current pipeline stage",
+        "options": [
+          "Applied",
+          "Screened",
+          "Interviewed",
+          "Offered"
+        ]
+      },
+      {
+        "name": "score",
+        "type": "number",
+        "description": "AI Screening Score",
+        "options": null
+      },
+      {
+        "name": "ctcCurrent",
+        "type": "number",
+        "description": "Current CTC",
+        "options": null
+      },
+      {
+        "name": "budgetMax",
+        "type": "number",
+        "description": "Maximum Budget for Role",
+        "options": null
+      },
+      {
+        "name": "skills",
+        "type": "array",
+        "description": "Extracted skills",
+        "options": null
+      },
+      {
+        "name": "hikePercentage",
+        "type": "number",
+        "description": "Calculated hike percentage",
+        "options": null
+      },
+      {
+        "name": "avatar",
+        "type": "text",
+        "description": "Avatar URL",
+        "options": null
+      }
+    ]
+  }
+]
